@@ -3,6 +3,7 @@
 Copies the generated entry.png (1024x1024, under 1 MiB: a cat caught
 sitting on a keyboard, paw still on the keys, innocent denying face,
 gibberish glowing on the monitor) to the output directory.
+Revised after a local run: PNG size inside the 1 MiB cap.
 """
 import os
 import shutil
